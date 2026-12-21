@@ -1,3 +1,5 @@
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Trendyol/go-mongo-cdc-cassandra/badge)](https://scorecard.dev/viewer/?uri=github.com/Trendyol/go-mongo-cdc-cassandra)
 # Go Mongo CDC Cassandra
 
 MongoDB Change Data Capture (CDC) connector for Apache Cassandra. This library
